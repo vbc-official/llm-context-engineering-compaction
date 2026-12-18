@@ -1,0 +1,17 @@
+{
+  "name": "llm-context-engineering-compaction",
+  "displayName": "Context Window Budgeting, Summarization, and State Compaction (Quản lý ngân sách Context Window, tóm tắt và nén trạng thái)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-context-engineering-compaction",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Context Window Budgeting, Summarization, and State Compaction | Quản lý ngân sách Context Window, tóm tắt và nén trạng thái - Quản lý cửa sổ ngữ cảnh LLM có hệ thống thông qua phân bổ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-context-engineering-compaction (Quản lý ngân sách Context Window, tóm tắt và nén trạng thái) to my current task",
+    "Validate inputs and checklist for llm-context-engineering-compaction"
+  ]
+}
